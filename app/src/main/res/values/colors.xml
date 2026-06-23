@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#475569</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#F1F5F9</color>
+    <color name="on_primary_container">#0F172A</color>
+
+    <color name="secondary">#00796B</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#B2DFDB</color>
+    <color name="on_secondary_container">#00201C</color>
+
+    <color name="tertiary">#5D4037</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#D7CCC8</color>
+    <color name="on_tertiary_container">#1A0A06</color>
+
+    <color name="background">#FAFBFC</color>
+    <color name="on_background">#1A1C1E</color>
+    <color name="surface">#FAFBFC</color>
+    <color name="on_surface">#1A1C1E</color>
+    <color name="surface_variant">#E7E9EE</color>
+    <color name="on_surface_variant">#44474E</color>
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+
+    <color name="error">#B3261E</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="error_container">#F9DEDC</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <color name="success">#2E7D32</color>
+    <color name="warning">#ED6C02</color>
+
+    <color name="dark_primary">#94A3B8</color>
+    <color name="dark_on_primary">#0F172A</color>
+    <color name="dark_primary_container">#334155</color>
+    <color name="dark_on_primary_container">#F1F5F9</color>
+
+    <color name="dark_secondary">#80CBC4</color>
+    <color name="dark_on_secondary">#003731</color>
+    <color name="dark_secondary_container">#005048</color>
+    <color name="dark_on_secondary_container">#B2DFDB</color>
+
+    <color name="dark_tertiary">#BCAAA4</color>
+    <color name="dark_on_tertiary">#3E2723</color>
+    <color name="dark_tertiary_container">#4E342E</color>
+    <color name="dark_on_tertiary_container">#D7CCC8</color>
+
+    <color name="dark_background">#101418</color>
+    <color name="dark_on_background">#E2E2E6</color>
+    <color name="dark_surface">#101418</color>
+    <color name="dark_on_surface">#E2E2E6</color>
+    <color name="dark_surface_variant">#2A2F36</color>
+    <color name="dark_on_surface_variant">#C4C7CF</color>
+    <color name="dark_outline">#938F94</color>
+    <color name="dark_outline_variant">#49454F</color>
+
+    <color name="dark_error">#F2B8B5</color>
+    <color name="dark_on_error">#601410</color>
+    <color name="dark_error_container">#8C1D18</color>
+    <color name="dark_on_error_container">#F9DEDC</color>
+
+    <color name="dark_success">#81C784</color>
+    <color name="dark_warning">#FFFFB74D</color>
+
+    <!-- Card colors for status dashboard -->
+    <color name="card_revisi">#FEF3C7</color> <!-- Yellow pastel -->
+    <color name="card_ditolak">#FDE8E8</color> <!-- Red pastel -->
+    <color name="card_default">#FFFFFF</color>
+    <color name="card_success">#E8F5E9</color> <!-- Green pastel -->
+    <color name="navy">#1B365D</color>
+    <color name="grey_disabled">#94A3B8</color>
+    <color name="notification_unread_bg">#EBF5FF</color>
+</resources>

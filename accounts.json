@@ -1,0 +1,234 @@
+{"users": [
+{
+  "localId": "2n5HKSYgtSfBTW0fh3LuW5VnXH03",
+  "email": "tendik3@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "2TTkPNuhf6aUsWGjeFyd25tl1RkD64aRPjxmdXYwOOYhySw5nV7b4crW+4Z7d8m1GAnh2yIwpcZ0bfzmxpAi5w==",
+  "salt": "am/DYQ1cs2Q2sw==",
+  "lastSignedInAt": "1781791935605",
+  "createdAt": "1781605105723",
+  "providerUserInfo": []
+},
+{
+  "localId": "7vSbkubyGcUizrDe5yqAqZ7peo82",
+  "email": "tendik@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "gyiwSnBODu2CyVlkKljoUd0IDCoJMjWMRs/FFydo6GwOC360X7RrZ/VNLw6/1leLN1DAGBWVrz88CoTF7W6mog==",
+  "salt": "jMgdY0ZrnEXsaA==",
+  "lastSignedInAt": "1781612852540",
+  "createdAt": "1781606162181",
+  "providerUserInfo": []
+},
+{
+  "localId": "DFCn0jRproUG15t2Ch9hWMbkqni2",
+  "email": "patarnotstar@gmail.com",
+  "emailVerified": true,
+  "passwordHash": "acOjyYvmqh3lZBa1iMeVCQltVQClQnEjaGILtICQVaYwqt2OAlnGdPA3Sh2DYr87sAioK5QW7hpLjk1dkq8grw==",
+  "salt": "Vm7MYmDqO186BA==",
+  "lastSignedInAt": "1781687914983",
+  "createdAt": "1781612590712",
+  "providerUserInfo": []
+},
+{
+  "localId": "INOs4bKgPaNFPPwP8BWNc6yjJIO2",
+  "email": "orang1@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "tVHgNzpK7skRUNHMzt3w1vSo7y8FbhIU/aKGJugTwHgWxQBlTBJr4GL+FK+0xGtlJXrhwemZF6z3cot944c5LA==",
+  "salt": "FdOXXmmApAK8Ig==",
+  "lastSignedInAt": "1781785003384",
+  "createdAt": "1781780203689",
+  "providerUserInfo": []
+},
+{
+  "localId": "JSSY1RlNbLeqSaNp6OsmTx6bJA33",
+  "email": "brayennov@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "jBLkyd2H0CauaZI8VjYexO+A9JmiE7fNh2ebuEfxHvvWWlABZ3BESZxNcr8TPo5utwT+UVfxVbOv0NdUcoyaAg==",
+  "salt": "pCMn/+mKy7Akww==",
+  "lastSignedInAt": "1781728566183",
+  "createdAt": "1781617527354",
+  "providerUserInfo": []
+},
+{
+  "localId": "Uzro8OOSjgQOyfMAV568G1HLk423",
+  "email": "orang3@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "Qzc6J+2nEXDb1Wq3wVL1oOEAh1ShWt2B7N/+RJKOWm3l9lX57eg2l5I/eS5TAtjfoukAyHJC1NTzMvG9mF/R7A==",
+  "salt": "GCgYIgB3/7Vsew==",
+  "lastSignedInAt": "1781785193165",
+  "createdAt": "1781780325660",
+  "providerUserInfo": []
+},
+{
+  "localId": "WMoXztfU4PXy446itnWIc5V5MNx1",
+  "email": "tendik1@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "3pjhYE+qmYc8R3JrtnZ0rc8QIub7nRMuYS6DFE99K2daMTdMGznUy2xVaA/qXn8Cm4BxciygYRdglLQyT00CvA==",
+  "salt": "NltjFY/lgOti/Q==",
+  "lastSignedInAt": "1781791924082",
+  "createdAt": "1781782032455",
+  "providerUserInfo": []
+},
+{
+  "localId": "Zv1Qnij62lfPotdeJK29N8iOiiL2",
+  "email": "koor@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "cKh5bhwbtQcKJ97h9AfriTwz3Hsswo67qlABdw6YLZmgTn58i4FHa9oIXrRLbeWT9bt0p+Od1sYzotoNf6kJGg==",
+  "salt": "6P2zL6fm1VbTXw==",
+  "lastSignedInAt": "1781784415256",
+  "createdAt": "1781615159251",
+  "providerUserInfo": []
+},
+{
+  "localId": "admin-001",
+  "email": "admin@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "G5eKYp3iJOsVWdeN1HarG7myDGbhHVyT3Itw9Iz5W3tAFXeLzEJdHRZAVRY8CrFZOg4XfhxYQP8AcltTvBKMlw==",
+  "salt": "u16hDeY9RA+Czg==",
+  "displayName": "Admin Sistem",
+  "lastSignedInAt": "1781792097908",
+  "createdAt": "1781603010047",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "dosen-001",
+  "email": "koordinator@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "3k81KWaiZdadbyEKCsKKx7qIrCfOGmMvEPyi7AkfsUrzlW96uwv07Sey7xNMqSxTvnGcbOABOw3OdYp6oyBtRA==",
+  "salt": "kUzx/10R7v7HKw==",
+  "displayName": "Prof. Ahmad Koordinator",
+  "createdAt": "1781603015071",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "dosen-002",
+  "email": "dosen1@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "Mrbp5+bqdaR6M35ycZ4NLWkGoQJ5E46qNKfUA9v2D8oe/SNao59mjWu2x67BXBncvop/vUNSauf1WA8wZ1ywRg==",
+  "salt": "syuX1AyNtDrM1w==",
+  "displayName": "Dr. Budi Dosen",
+  "createdAt": "1781603016672",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "dosen-003",
+  "email": "dosen2@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "Jqxdv/NFZ47R7mtPIkVCjmZI5amjr0+938n500JIpt5cp7Y3r9xEZbQjE4fDC5l1pRPWebY30LR13owVT6aM7Q==",
+  "salt": "37FSpkXvDH8txA==",
+  "displayName": "Dr. Citra Dosen",
+  "createdAt": "1781603019442",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "hmb8DV3HKnYKXkpIFo66g432fVZ2",
+  "email": "patari@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "aCxk01bmAZa8yc2WmilfO8f7yeIMuEeW1QBH23JVwELiPn9dwus/c5TteU4/QJlyY7dFjAwSR1o/oDjLnhiMfQ==",
+  "salt": "hQfVXQWHSqDp+w==",
+  "lastSignedInAt": "1781695773969",
+  "createdAt": "1781695302988",
+  "providerUserInfo": []
+},
+{
+  "localId": "m93zMw0Q0zZ00yud6ylk8IOTrJi2",
+  "email": "tester.student@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "uu8ukq5qndmAEF4pnCMSXshgjTC3c0dX8zIvN3ZUfALappFMUMC0BbgaZ9SPZBUkW6pTkGBfujTXcaKZQUet1w==",
+  "salt": "wqzoTly4Nn33+A==",
+  "displayName": "Tester Student",
+  "lastSignedInAt": "1781729510342",
+  "createdAt": "1781723715183",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "mhs-001",
+  "email": "bray@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "UG9ek6snRFtBHb7i/VCY+Ks0jELgGX9B3oqgHtdQwV2ne+t46gI77zY1hH+zucsftTTOzH4LXwcAtBPYGcUxQQ==",
+  "salt": "HShYC0hpb41DHw==",
+  "displayName": "Brayen Novendra",
+  "createdAt": "1781603021331",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "mhs-002",
+  "email": "budi@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "pc+LIami3kAE+DC+26atSwZdT6CnaUZ94RSNQQxEtCMjH1xep7dFNVmIRruu36CcascbH402LiaTcmFnAdQlBQ==",
+  "salt": "R99kdi8Ohk2Fvg==",
+  "displayName": "Budi Mahasiswa",
+  "createdAt": "1781603022701",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "mhs-003",
+  "email": "putri@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "qLiuLZWEvCytgARgk6XeRJxebb2AqH1+3yv9ALBpOECL8vIaGqe0OXGf2+0B+znrlLYiTpVLYqDmsovcfnIeLg==",
+  "salt": "gbuaB67PMlYcEg==",
+  "displayName": "Putri Mahasiswa",
+  "lastSignedInAt": "1781611098851",
+  "createdAt": "1781603024883",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "nyaLEFsoyHc2NO9ohiCT2yVjfWn2",
+  "email": "yen@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "smNV+l4/2otjRt7E20E1uohM3+feLTe4IgEf6t2XDVQ0uA7EES4657xoM80R3H2RHXpT0HRtsZn7uZfmcRpyTw==",
+  "salt": "eJ5F8dkusPllfQ==",
+  "lastSignedInAt": "1781695700221",
+  "createdAt": "1781695401422",
+  "providerUserInfo": []
+},
+{
+  "localId": "sPaWD19NEkZ5Z3rGx9mXb4T68Bn2",
+  "email": "brayencfc@gmail.com",
+  "emailVerified": true,
+  "passwordHash": "SHpFLBM4iExJTPB8Th1hP0sXsg0qe8Cpwf9Z61X7kIJy/TijB8OaDd2US8WPHStHQ/gskWG/PvC4h2YegA6ifw==",
+  "salt": "ZDTRBW+NmFuiIA==",
+  "lastSignedInAt": "1781791890386",
+  "createdAt": "1781605177145",
+  "providerUserInfo": []
+},
+{
+  "localId": "tendik-001",
+  "email": "hendra@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "KLihHN1MDjkOFy9sVQTIcivW/koGObihm0dFe9LA+0MK+PBlYjN9cAvbHiHkl78iGOn9UMDqU4ilGcpJlW7LjA==",
+  "salt": "SZKftgea0zZ3Uw==",
+  "displayName": "Budi hendra",
+  "createdAt": "1781603012124",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "tendik-002",
+  "email": "siti@itk.ac.id",
+  "emailVerified": false,
+  "passwordHash": "6E43ceS8MCnxyDZnBoFAByumCmhLZKIQZp8vy37sX++3JW76qzI+QA90KTBEdq7NyTUyBjWuFOL5oyiAyjWVQA==",
+  "salt": "edJ77fy/i9A5Gw==",
+  "displayName": "Siti Rahayu",
+  "createdAt": "1781603013551",
+  "disabled": false,
+  "providerUserInfo": []
+},
+{
+  "localId": "zUDd37f5nFSy55S35CfER2iMC8l2",
+  "email": "orang2@gmail.com",
+  "emailVerified": false,
+  "passwordHash": "bVpnXBsoo9533VOlyJei5ht1kMuueTqsdT1KJBq01Gm71sOlOOQLcZD5MeIacaj8Z4BCGtBtaDigLK0D228IzQ==",
+  "salt": "Dr25pXcmtAkkMw==",
+  "lastSignedInAt": "1781780282268",
+  "createdAt": "1781780282268",
+  "providerUserInfo": []
+}]}

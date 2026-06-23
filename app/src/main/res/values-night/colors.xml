@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#94A3B8</color>
+    <color name="on_primary">#0F172A</color>
+    <color name="primary_container">#334155</color>
+    <color name="on_primary_container">#F1F5F9</color>
+
+    <color name="secondary">#80CBC4</color>
+    <color name="on_secondary">#003731</color>
+    <color name="secondary_container">#005048</color>
+    <color name="on_secondary_container">#B2DFDB</color>
+
+    <color name="tertiary">#BCAAA4</color>
+    <color name="on_tertiary">#3E2723</color>
+    <color name="tertiary_container">#4E342E</color>
+    <color name="on_tertiary_container">#D7CCC8</color>
+
+    <color name="background">#101418</color>
+    <color name="on_background">#E2E2E6</color>
+    <color name="surface">#101418</color>
+    <color name="on_surface">#E2E2E6</color>
+    <color name="surface_variant">#2A2F36</color>
+    <color name="on_surface_variant">#C4C7CF</color>
+    <color name="outline">#938F94</color>
+    <color name="outline_variant">#49454F</color>
+
+    <color name="error">#F2B8B5</color>
+    <color name="on_error">#601410</color>
+    <color name="error_container">#8C1D18</color>
+    <color name="on_error_container">#F9DEDC</color>
+
+    <color name="success">#81C784</color>
+    <color name="warning">#FFFFB74D</color>
+
+    <!-- Card colors for status dashboard (Dark mode) -->
+    <color name="card_revisi">#332B00</color> <!-- Dark yellow pastel -->
+    <color name="card_ditolak">#3D1E1E</color> <!-- Dark red pastel -->
+    <color name="card_default">#1E2228</color>
+    <color name="card_success">#1B382B</color> <!-- Dark green pastel -->
+    <color name="notification_unread_bg">#1E293B</color>
+</resources>

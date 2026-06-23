@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layout_header"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Kembali"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/on_primary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Detail Verifikasi"
+            android:textColor="@color/on_primary"
+            android:textAppearance="@style/TextAppearance.App.TitleMedium"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btn_back"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    
+    <TextView
+        android:id="@+id/text_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:textColor="@color/error"
+        android:gravity="center"
+        android:visibility="gone"
+        android:textAppearance="@style/TextAppearance.App.BodyMedium"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    
+    <ProgressBar
+        android:id="@+id/progress_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    
+    <ScrollView
+        android:id="@+id/layout_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layout_header">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="24dp">
+
+            
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_mhs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/card_default"
+                app:cardCornerRadius="@dimen/corner_medium"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/lbl_mhs"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Data Mahasiswa"
+                        android:textColor="@color/outline"
+                        android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                    <TextView
+                        android:id="@+id/text_mhs_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Nama Mahasiswa"
+                        android:textStyle="bold"
+                        android:textColor="@color/on_surface"
+                        android:textAppearance="@style/TextAppearance.App.TitleMedium"
+                        app:layout_constraintTop_toBottomOf="@id/lbl_mhs"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                    <TextView
+                        android:id="@+id/text_mhs_nim"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="NIM: 00000000"
+                        android:textColor="@color/outline"
+                        android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                        app:layout_constraintTop_toBottomOf="@id/text_mhs_name"
+                        app:layout_constraintStart_toStartOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_jenis_kp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Jenis KP"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface_variant"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_mhs"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_jenis_kp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/primary_container"
+                app:cardCornerRadius="@dimen/corner_small"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/lbl_jenis_kp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/text_val_jenis_kp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="14dp"
+                    android:text="-"
+                    android:textColor="@color/on_surface"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_nama_mitra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Nama Instansi/Perusahaan"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface_variant"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_jenis_kp"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_nama_mitra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/primary_container"
+                app:cardCornerRadius="@dimen/corner_small"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/lbl_nama_mitra"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/text_val_nama_mitra"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="14dp"
+                    android:text="-"
+                    android:textColor="@color/on_surface"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_alamat_mitra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Alamat Instansi"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface_variant"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_nama_mitra"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_alamat_mitra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/primary_container"
+                app:cardCornerRadius="@dimen/corner_small"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/lbl_alamat_mitra"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/text_val_alamat_mitra"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="14dp"
+                    android:text="-"
+                    android:textColor="@color/on_surface"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_periode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Periode Pelaksanaan"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface_variant"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_alamat_mitra"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_periode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/primary_container"
+                app:cardCornerRadius="@dimen/corner_small"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/lbl_periode"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/text_val_periode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="14dp"
+                    android:text="-"
+                    android:textColor="@color/on_surface"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_sks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="SKS Lulus"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface_variant"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_periode"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_sks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:cardBackgroundColor="@color/primary_container"
+                app:cardCornerRadius="@dimen/corner_small"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/lbl_sks"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+                    android:id="@+id/text_val_sks"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="14dp"
+                    android:text="-"
+                    android:textColor="@color/on_surface"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            
+            <TextView
+                android:id="@+id/lbl_berkas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="Daftar Berkas Persyaratan"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface"
+                android:textAppearance="@style/TextAppearance.App.TitleMedium"
+                app:layout_constraintTop_toBottomOf="@id/card_sks"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_berkas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintTop_toBottomOf="@id/lbl_berkas"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:listitem="@layout/item_berkas" />
+
+            <TextView
+                android:id="@+id/text_empty_berkas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Tidak ada berkas terlampir"
+                android:textColor="@color/outline"
+                android:gravity="center"
+                android:visibility="gone"
+                android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                app:layout_constraintTop_toBottomOf="@id/lbl_berkas"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_verifikasi_form"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                app:cardBackgroundColor="@color/card_default"
+                app:cardCornerRadius="@dimen/corner_medium"
+                app:strokeColor="@color/outline_variant"
+                app:strokeWidth="1dp"
+                app:layout_constraintTop_toBottomOf="@id/rv_berkas"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/lbl_hasil_verifikasi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hasil Verifikasi Seluruh Berkas"
+                        android:textStyle="bold"
+                        android:textColor="@color/on_surface"
+                        android:textAppearance="@style/TextAppearance.App.TitleSmall"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintStart_toStartOf="parent" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_status"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:hint="Pilih status"
+                        app:layout_constraintTop_toBottomOf="@id/lbl_hasil_verifikasi"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent">
+
+                        <AutoCompleteTextView
+                            android:id="@+id/act_status"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="none" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_catatan"
+                        style="@style/Widget.App.TextInputLayout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:hint="Catatan Revisi / Penolakan"
+                        app:layout_constraintTop_toBottomOf="@id/til_status"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/edt_catatan"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top|start"
+                            android:inputType="textMultiLine"
+                            android:minLines="3" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_submit"
+                        style="@style/Widget.App.Button"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="24dp"
+                        android:text="Kirim Hasil Verifikasi"
+                        app:layout_constraintTop_toBottomOf="@id/til_catatan"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                    <ProgressBar
+                        android:id="@+id/progress_submitting"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginTop="16dp"
+                        android:visibility="gone"
+                        app:layout_constraintTop_toBottomOf="@id/til_catatan"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

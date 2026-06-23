@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        app:title="Pendaftaran KP"
+        app:titleTextColor="@color/on_primary"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        
+        <ProgressBar
+            android:id="@+id/progress_initial_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="visible" />
+
+        
+        <ScrollView
+            android:id="@+id/layout_form"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_l">
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_nama_mitra"
+                    style="@style/Widget.App.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nama Mitra Industri">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_nama_mitra"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_alamat_mitra"
+                    style="@style/Widget.App.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Alamat Mitra">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_alamat_mitra"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_jumlah_sks"
+                    style="@style/Widget.App.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Jumlah SKS lulus">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_jumlah_sks"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:maxLines="1"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_jenis_kp"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Jenis KP"
+                    app:boxCornerRadiusTopStart="@dimen/corner_small"
+                    app:boxCornerRadiusTopEnd="@dimen/corner_small"
+                    app:boxCornerRadiusBottomStart="@dimen/corner_small"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner_small"
+                    app:boxStrokeColor="@color/outline">
+
+                    <AutoCompleteTextView
+                        android:id="@+id/act_jenis_kp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_dosen_usulan"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Usulan Dosen Pembimbing *"
+                    android:visibility="gone"
+                    app:boxCornerRadiusTopStart="@dimen/corner_small"
+                    app:boxCornerRadiusTopEnd="@dimen/corner_small"
+                    app:boxCornerRadiusBottomStart="@dimen/corner_small"
+                    app:boxCornerRadiusBottomEnd="@dimen/corner_small"
+                    app:boxStrokeColor="@color/outline">
+
+                    <AutoCompleteTextView
+                        android:id="@+id/act_dosen_usulan"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_tanggal_mulai"
+                    style="@style/Widget.App.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Tanggal Mulai KP">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_tanggal_mulai"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_tanggal_selesai"
+                    style="@style/Widget.App.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_l"
+                    android:hint="Tanggal Selesai KP">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/edt_tanggal_selesai"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:clickable="true"
+                        android:focusable="false"
+                        android:textAppearance="@style/TextAppearance.App.BodyLarge" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xl"
+                    android:text="Unggah Berkas Wajib"
+                    android:textAppearance="@style/TextAppearance.App.TitleMedium"
+                    android:textColor="@color/on_surface"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xxs"
+                    android:text="Pilih berkas format PDF, JPG, atau PNG (Maks. 2 MB) untuk masing-masing berkas wajib berikut:"
+                    android:textAppearance="@style/TextAppearance.App.BodySmall"
+                    android:textColor="@color/outline" />
+
+                
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_m"
+                    android:text="Surat Persetujuan Mitra *"
+                    android:textStyle="bold"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                    android:textColor="@color/on_surface" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_file_picker_container"
+                    android:padding="8dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_pick_surat"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pilih Berkas"
+                        app:strokeColor="@color/outline" />
+
+                    <TextView
+                        android:id="@+id/text_surat_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Tidak ada berkas terpilih"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textColor="@color/outline"
+                        android:textAppearance="@style/TextAppearance.App.BodySmall" />
+                </LinearLayout>
+
+                
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_m"
+                    android:text="Transkrip Nilai *"
+                    android:textStyle="bold"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                    android:textColor="@color/on_surface" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_file_picker_container"
+                    android:padding="8dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_pick_transkrip"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pilih Berkas"
+                        app:strokeColor="@color/outline" />
+
+                    <TextView
+                        android:id="@+id/text_transkrip_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Tidak ada berkas terpilih"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textColor="@color/outline"
+                        android:textAppearance="@style/TextAppearance.App.BodySmall" />
+                </LinearLayout>
+
+                
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_m"
+                    android:text="Formulir Pendaftaran KP *"
+                    android:textStyle="bold"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                    android:textColor="@color/on_surface" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_file_picker_container"
+                    android:padding="8dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_pick_form_pendaftaran"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Pilih Berkas"
+                        app:strokeColor="@color/outline" />
+
+                    <TextView
+                        android:id="@+id/text_form_pendaftaran_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Tidak ada berkas terpilih"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:textColor="@color/outline"
+                        android:textAppearance="@style/TextAppearance.App.BodySmall" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_daftar"
+                    style="@style/Widget.App.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="32dp"
+                    android:text="Daftar KP" />
+
+                <ProgressBar
+                    android:id="@+id/progress_loading"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/text_error"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/error"
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layout_sedang_berlangsung"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/spacing_l"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/text_berlangsung_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pendaftaran KP Anda sedang berlangsung"
+                    android:textAppearance="@style/TextAppearance.App.TitleLarge"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:textColor="@color/on_surface" />
+
+                <TextView
+                    android:id="@+id/text_berlangsung_desc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center"
+                    android:text="Anda sudah memiliki permohonan KP yang aktif. Pantau status permohonan Anda melalui halaman Status Pendaftaran."
+                    android:textAppearance="@style/TextAppearance.App.BodyMedium"
+                    android:textColor="@color/outline" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_berlangsung_action"
+                    style="@style/Widget.App.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="24dp"
+                    android:text="Lihat Status Pendaftaran" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active state uses navy (on_primary_container) -->
+    <item android:state_checked="true" android:color="@color/on_primary_container" />
+    <!-- Inactive state uses outline with reduced opacity (alpha) -->
+    <item android:color="@color/outline" android:alpha="0.6" />
+</selector>

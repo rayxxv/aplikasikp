@@ -1,0 +1,36 @@
+
+> Configure project :app
+WARNING: The option setting 'android.disallowKotlinSourceSets=false' is experimental.
+The current default is 'true'.
+
+> Task :backend:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :backend:compileKotlin UP-TO-DATE
+> Task :backend:compileJava NO-SOURCE
+> Task :backend:processResources UP-TO-DATE
+> Task :backend:classes UP-TO-DATE
+
+> Task :backend:run
+2026-06-21 04:17:16.484 [main] INFO  ktor.application - Autoreload is disabled because the development mode is off.
+2026-06-21 04:17:16.903 [main] INFO  com.aplikasikp.backend.Application - Firebase Admin SDK Berhasil diinisialisasi
+2026-06-21 04:17:17.694 [main] INFO  com.aplikasikp.backend.Application - Memulai pembersihan data duplikat koordinator dan kuota bimbingan di Firestore...
+2026-06-21 04:17:31.320 [main] INFO  com.aplikasikp.backend.Application - Pembersihan database selesai dengan sukses!
+2026-06-21 04:17:31.321 [main] INFO  com.aplikasikp.backend.Application - Memulai migrasi data permohonan_kp di Firestore...
+2026-06-21 04:17:31.730 [main] INFO  com.aplikasikp.backend.Application - Memulai pembersihan data berkas lama/sampah di Firestore...
+2026-06-21 04:17:32.848 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas b3b1be9d-381c-45be-bd51-7f598d5da4d7 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:33.164 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 0942936f-0a60-49da-aa97-75159aaa825a dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:33.493 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 18a9d26b-4d71-4e68-82ce-5a6fb236865e dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:33.807 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas c8887b92-f3ae-4f0e-97d3-c42633a13e76 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:34.126 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 85609f52-bd76-4be8-8cc4-c52a8c64ec22 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:34.443 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 072fef57-4941-4a8a-914a-0c4826b786d3 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:34.753 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 9062ce4d-3157-4c4c-bfcf-65f598894a8d dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:35.289 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 2ed9607a-12c0-481b-a5f5-a35057cab110 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:35.814 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas a302870e-b81b-49da-8261-7dcff90afc04 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:36.127 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 62259ba9-2517-475e-b129-07398ceb2fcf dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:36.443 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 5c8f78f6-f59d-48c7-b705-e77d50b57182 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:36.754 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 0a1dbea8-136c-4933-b077-59a6de06e1c9 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:37.070 [main] INFO  com.aplikasikp.backend.Application - Migrasi berkas 9b42e032-ce3c-4b52-bf75-af042cbf9543 dari KTM -> FORM_PENDAFTARAN_KP
+2026-06-21 04:17:37.071 [main] INFO  com.aplikasikp.backend.Application - Migrasi data permohonan_kp selesai dengan sukses!
+2026-06-21 04:17:37.689 [main] INFO  ktor.application - DIAGNOSTIC STATUS COUNTS: {REVISI=3, TIDAK_DISETUJUI=12, DIPLOTTING=6, DITOLAK=5, SAH=2}
+2026-06-21 04:17:37.689 [main] INFO  com.aplikasikp.backend.Application - Memulai pemantauan database Firestore...
+2026-06-21 04:17:37.724 [main] INFO  ktor.application - Application started in 21.272 seconds.
+2026-06-21 04:17:37.914 [DefaultDispatcher-worker-1] INFO  ktor.application - Responding at http://127.0.0.1:8082

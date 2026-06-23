@@ -1,0 +1,18 @@
+<configuration>
+    <!-- 1. Konfigurasi Pencetak Log Ke Konsol/Terminal (STDOUT) -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- Mengatur format tampilan log: [Tanggal Waktu] [Thread] [Level Log] [Nama Class] - [Pesan Log] -->
+            <pattern>%d{YYYY-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 2. Mengatur Level Minimum Log yang Dicetak (INFO) -->
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+    <!-- 3. Mencegah log bawaan engine web server (Jetty/Netty) mencetak log berlebihan yang membingungkan -->
+    <logger name="org.eclipse.jetty" level="INFO"/>
+    <logger name="io.netty" level="INFO"/>
+</configuration>

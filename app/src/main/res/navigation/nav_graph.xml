@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splash_fragment">
+
+    <!-- SPLASH -->
+    <fragment
+        android:id="@+id/splash_fragment"
+        android:name="com.aplikasikp.ui.auth.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash"
+        tools:layout_x="100"
+        tools:layout_y="100">
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/login"
+            app:popUpTo="@id/splash_fragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_mainFragment"
+            app:destination="@id/main_fragment"
+            app:popUpTo="@id/splash_fragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- LOGIN -->
+    <fragment
+        android:id="@+id/login"
+        android:name="com.aplikasikp.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login"
+        tools:layout_x="100"
+        tools:layout_y="300">
+        <action
+            android:id="@+id/action_login_to_mainFragment"
+            app:destination="@id/main_fragment"
+            app:popUpTo="@id/login"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_login_to_lupaKataSandi"
+            app:destination="@id/lupa_kata_sandi" />
+        <action
+            android:id="@+id/action_login_to_dosenAccessDenied"
+            app:destination="@id/dosen_access_denied" />
+    </fragment>
+
+    <!-- LUPA KATA SANDI -->
+    <fragment
+        android:id="@+id/lupa_kata_sandi"
+        android:name="com.aplikasikp.ui.auth.LupaKataSandiFragment"
+        android:label="Lupa Kata Sandi"
+        tools:layout="@layout/fragment_lupa_kata_sandi"
+        tools:layout_x="100"
+        tools:layout_y="500" />
+
+    <!-- ACCESS DENIED -->
+    <fragment
+        android:id="@+id/access_denied"
+        android:name="com.aplikasikp.ui.auth.access_denied.AccessDeniedFragment"
+        android:label="Access Denied"
+        tools:layout="@layout/fragment_access_denied"
+        tools:layout_x="100"
+        tools:layout_y="700" />
+
+    <fragment
+        android:id="@+id/dosen_access_denied"
+        android:name="com.aplikasikp.ui.auth.access_denied.DosenAccessDeniedFragment"
+        android:label="Dosen Access Denied"
+        tools:layout="@layout/fragment_dosen_access_denied"
+        tools:layout_x="100"
+        tools:layout_y="900" />
+
+    <!-- GANTI KATA SANDI -->
+    <fragment
+        android:id="@+id/ganti_kata_sandi"
+        android:name="com.aplikasikp.ui.auth.GantiKataSandiFragment"
+        android:label="Ganti Kata Sandi"
+        tools:layout="@layout/fragment_ganti_kata_sandi"
+        tools:layout_x="100"
+        tools:layout_y="1100" />
+
+    <!-- SHELL UTAMA (MAIN SHIELD) -->
+    <fragment
+        android:id="@+id/main_fragment"
+        android:name="com.aplikasikp.ui.main.MainFragment"
+        android:label="Main"
+        tools:layout="@layout/fragment_main"
+        tools:layout_x="450"
+        tools:layout_y="300">
+        <action
+            android:id="@+id/action_main_fragment_to_riwayat_permohonan"
+            app:destination="@id/riwayat_permohonan" />
+        <action
+            android:id="@+id/action_main_fragment_to_detail_pengajuan"
+            app:destination="@id/detail_pengajuan" />
+        <action
+            android:id="@+id/action_main_fragment_to_upload_berkas_pengganti"
+            app:destination="@id/upload_berkas_pengganti" />
+        <action
+            android:id="@+id/action_main_fragment_to_detail_riwayat_mahasiswa"
+            app:destination="@id/detail_riwayat_mahasiswa" />
+        <action
+            android:id="@+id/action_main_fragment_to_detail_verifikasi"
+            app:destination="@id/detail_verifikasi" />
+        <action
+            android:id="@+id/action_main_fragment_to_detail_verifikasi_lanjutan"
+            app:destination="@id/detail_verifikasi_lanjutan" />
+        <action
+            android:id="@+id/action_main_fragment_to_plotting_dosbing"
+            app:destination="@id/plotting_dosbing" />
+        <action
+            android:id="@+id/action_main_fragment_to_detail_plotting"
+            app:destination="@id/detail_plotting" />
+        <action
+            android:id="@+id/action_main_fragment_to_tambah_mahasiswa"
+            app:destination="@id/tambah_mahasiswa" />
+        <action
+            android:id="@+id/action_main_fragment_to_tambah_dosen"
+            app:destination="@id/tambah_dosen" />
+        <action
+            android:id="@+id/action_main_fragment_to_tambah_tendik"
+            app:destination="@id/tambah_tendik" />
+        <action
+            android:id="@+id/action_main_fragment_to_edit_mahasiswa"
+            app:destination="@id/edit_mahasiswa" />
+        <action
+            android:id="@+id/action_main_fragment_to_edit_dosen"
+            app:destination="@id/edit_dosen" />
+        <action
+            android:id="@+id/action_main_fragment_to_notifikasi"
+            app:destination="@id/notifikasi" />
+        <action
+            android:id="@+id/action_main_fragment_to_ganti_kata_sandi"
+            app:destination="@id/ganti_kata_sandi" />
+    </fragment>
+
+    <!-- DETAIL SCREENS (SIBLING DARI MAIN FRAGMENT) -->
+
+    <!-- Mahasiswa details -->
+    <fragment
+        android:id="@+id/riwayat_permohonan"
+        android:name="com.aplikasikp.ui.mahasiswa.riwayat_permohonan.RiwayatPermohonanFragment"
+        android:label="Riwayat Permohonan"
+        tools:layout="@layout/fragment_riwayat_permohonan"
+        tools:layout_x="800"
+        tools:layout_y="100" />
+
+    <fragment
+        android:id="@+id/detail_pengajuan"
+        android:name="com.aplikasikp.ui.mahasiswa.detail_pengajuan.DetailPengajuanFragment"
+        android:label="Detail Pengajuan"
+        tools:layout="@layout/fragment_detail_pengajuan"
+        tools:layout_x="800"
+        tools:layout_y="300">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+        <argument
+            android:name="berkasId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/upload_berkas_pengganti"
+        android:name="com.aplikasikp.ui.mahasiswa.upload_berkas_pengganti.UploadBerkasPenggantiFragment"
+        android:label="Upload Berkas Pengganti"
+        tools:layout="@layout/fragment_upload_berkas_pengganti"
+        tools:layout_x="800"
+        tools:layout_y="500">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+        <argument
+            android:name="berkasId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detail_riwayat_mahasiswa"
+        android:name="com.aplikasikp.ui.mahasiswa.detail_riwayat.DetailRiwayatMahasiswaFragment"
+        android:label="Detail Riwayat"
+        tools:layout="@layout/fragment_detail_riwayat_mahasiswa"
+        tools:layout_x="800"
+        tools:layout_y="700">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Tendik details -->
+    <fragment
+        android:id="@+id/detail_verifikasi"
+        android:name="com.aplikasikp.ui.tendik.detail_verifikasi.DetailVerifikasiFragment"
+        android:label="Detail Verifikasi"
+        tools:layout="@layout/fragment_detail_verifikasi"
+        tools:layout_x="1150"
+        tools:layout_y="100">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detail_verifikasi_lanjutan"
+        android:name="com.aplikasikp.ui.tendik.detail_verifikasi_lanjutan.DetailVerifikasiLanjutanFragment"
+        android:label="Verifikasi Lanjutan"
+        tools:layout="@layout/fragment_detail_verifikasi_lanjutan"
+        tools:layout_x="1150"
+        tools:layout_y="300">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+        <argument
+            android:name="berkasId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Koordinator details -->
+    <fragment
+        android:id="@+id/plotting_dosbing"
+        android:name="com.aplikasikp.ui.koordinator.plotting_dosbing.PlottingDosbingFragment"
+        android:label="Plotting Dosen Pembimbing"
+        tools:layout="@layout/fragment_plotting_dosbing"
+        tools:layout_x="1150"
+        tools:layout_y="500">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detail_plotting"
+        android:name="com.aplikasikp.ui.koordinator.detail_plotting.DetailPlottingFragment"
+        android:label="Detail Plotting"
+        tools:layout="@layout/fragment_detail_plotting"
+        tools:layout_x="1150"
+        tools:layout_y="700">
+        <argument
+            android:name="permohonanId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Admin details -->
+    <fragment
+        android:id="@+id/tambah_mahasiswa"
+        android:name="com.aplikasikp.ui.admin.tambah_mahasiswa.TambahMahasiswaFragment"
+        android:label="Tambah Mahasiswa"
+        tools:layout="@layout/fragment_tambah_mahasiswa"
+        tools:layout_x="1500"
+        tools:layout_y="100" />
+
+    <fragment
+        android:id="@+id/tambah_dosen"
+        android:name="com.aplikasikp.ui.admin.tambah_dosen.TambahDosenFragment"
+        android:label="Tambah Dosen"
+        tools:layout="@layout/fragment_tambah_dosen"
+        tools:layout_x="1500"
+        tools:layout_y="300" />
+
+    <fragment
+        android:id="@+id/tambah_tendik"
+        android:name="com.aplikasikp.ui.admin.tambah_tendik.TambahTendikFragment"
+        android:label="Tambah Tendik"
+        tools:layout="@layout/fragment_tambah_tendik"
+        tools:layout_x="1500"
+        tools:layout_y="500" />
+
+    <fragment
+        android:id="@+id/edit_mahasiswa"
+        android:name="com.aplikasikp.ui.admin.edit_mahasiswa.EditMahasiswaFragment"
+        android:label="Edit Mahasiswa"
+        tools:layout="@layout/fragment_edit_mahasiswa"
+        tools:layout_x="1500"
+        tools:layout_y="700">
+        <argument
+            android:name="uid"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/edit_dosen"
+        android:name="com.aplikasikp.ui.admin.edit_dosen.EditDosenFragment"
+        android:label="Edit Dosen"
+        tools:layout="@layout/fragment_edit_dosen"
+        tools:layout_x="1500"
+        tools:layout_y="900">
+        <argument
+            android:name="uid"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Notifikasi -->
+    <fragment
+        android:id="@+id/notifikasi"
+        android:name="com.aplikasikp.ui.notifikasi.NotifikasiFragment"
+        android:label="Notifikasi"
+        tools:layout="@layout/fragment_notifikasi"
+        tools:layout_x="1500"
+        tools:layout_y="1100" />
+
+</navigation>

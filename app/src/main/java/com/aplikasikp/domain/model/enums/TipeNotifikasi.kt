@@ -1,0 +1,14 @@
+package com.aplikasikp.domain.model.enums
+
+enum class TipeNotifikasi {
+    PERMOHONAN_BARU,
+    BERKAS_REVISI,
+    BERKAS_DITOLAK,
+    PERMOHONAN_SAH,
+    PLOTTING_SELESAI,
+    AKUN_DIBUAT,
+    RESET_PASSWORD,
+    PERMOHONAN_REVISI,
+    PERMOHONAN_DITOLAK,
+    PERMOHONAN_TIDAK_DISETUJUI
+}

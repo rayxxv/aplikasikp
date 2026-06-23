@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3987041738",
+    "project_id": "aplikasi-kp-a4911",
+    "storage_bucket": "aplikasi-kp-a4911.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3987041738:android:901c9c700d6506a9ccb333",
+        "android_client_info": {
+          "package_name": "com.aplikasikp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBguU6AIl8wPiD52950saPh9IahdthO6ug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

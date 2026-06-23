@@ -1,0 +1,9 @@
+.gradle
+.idea
+build
+app/build
+backend/build
+.kotlin
+gradlew.bat
+local.properties
+*.png
